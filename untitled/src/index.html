@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SpecBud | Smarter Gadget Decisions</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">⚡ SpecBud</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#form">Find Gadgets</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Smarter Gadget Decisions. Simplified by AI.</h1>
+    <p>Tell us your needs, and SpecBud will recommend the perfect gadget — complete with specs, deals, and reviews.</p>
+    <a href="#form" class="btn">Start Now</a>
+  </section>
+
+  <!-- Form Section -->
+  <section id="form" class="form-section">
+    <h2>Find your ideal gadget</h2>
+    <form id="preferenceForm">
+      <div class="form-row">
+        <div>
+          <label>Product Type</label>
+          <select name="productType" required>
+            <option value="laptop">Laptop</option>
+            <option value="phone">Phone</option>
+            <option value="tablet">Tablet</option>
+            <option value="earphone">Earphones</option>
+          </select>
+        </div>
+
+        <div>
+          <label>Budget (₹)</label>
+          <input type="number" name="budget" placeholder="Enter budget" required />
+        </div>
+      </div>
+
+      <label>Main Purpose</label>
+      <select name="purpose" required>
+        <option value="work">Work</option>
+        <option value="gaming">Gaming</option>
+        <option value="study">Study</option>
+        <option value="travel">Travel</option>
+        <option value="entertainment">Entertainment</option>
+      </select>
+
+      <button type="submit" class="btn">Get Recommendations</button>
+    </form>
+  </section>
+
+  <!-- Results Section -->
+  <section id="recommendationResults" class="results"></section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h2>About SpecBud</h2>
+    <p>
+      SpecBud is an AI-powered recommendation platform that helps you find gadgets tailored to your lifestyle, budget, and purpose.
+      We simplify the confusion of endless specs, reviews, and pricing — giving you the most efficient way to make smart tech decisions.
+    </p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>We’d love to hear your feedback or ideas!</p>
+    <p>Email: <a href="mailto:team@specbud.ai">team@specbud.ai</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 SpecBud | Made with 💡 by Team TechNavigators</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
